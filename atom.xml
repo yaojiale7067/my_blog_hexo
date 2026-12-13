@@ -8,55 +8,19 @@
     <author>
       <name>John Doe</name>
     </author>
-    <updated>2026-12-13T10:34:34.752Z</updated>
-    <entry>
-        <id>https://my-blog-hexo-eo1.pages.dev/2026/12/13/life/README/</id>
-        <title>生活</title>
-        <link rel="alternate" href="https://my-blog-hexo-eo1.pages.dev/2026/12/13/life/README/"/>
-        <content type="html">&lt;p&gt;&amp;lt;Catalog /&amp;gt;&lt;/p&gt;
-</content>
-        <updated>2026-12-13T10:34:34.752Z</updated>
-    </entry>
-    <entry>
-        <id>https://my-blog-hexo-eo1.pages.dev/2026/12/13/dev/README/</id>
-        <title>开发</title>
-        <link rel="alternate" href="https://my-blog-hexo-eo1.pages.dev/2026/12/13/dev/README/"/>
-        <content type="html">&lt;p&gt;&amp;lt;Catalog /&amp;gt;&lt;/p&gt;
-</content>
-        <updated>2026-12-13T10:34:34.747Z</updated>
-    </entry>
+    <updated>2026-12-13T10:34:34.740Z</updated>
     <entry>
         <id>https://my-blog-hexo-eo1.pages.dev/2026/12/13/README/</id>
-        <title>笔记 notes</title>
+        <title>开发</title>
         <link rel="alternate" href="https://my-blog-hexo-eo1.pages.dev/2026/12/13/README/"/>
-        <content type="html">&lt;h2 id=&#34;笔记&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#笔记&#34;&gt;#&lt;/a&gt; 笔记&lt;/h2&gt;
-&lt;p&gt;随笔, 感想, 生活中的一点..小事&lt;/p&gt;
-&lt;p&gt;开发, 学习, 生活, 一点胡思乱想, 分享一些自己的资源...&lt;/p&gt;
-&lt;p&gt;大概就是这些吧&lt;/p&gt;
-&lt;p&gt;&amp;lt;Catalog /&amp;gt;&lt;/p&gt;
+        <content type="html">&lt;p&gt;&amp;lt;Catalog /&amp;gt;&lt;/p&gt;
 </content>
         <updated>2026-12-13T10:34:34.740Z</updated>
     </entry>
     <entry>
-        <id>https://my-blog-hexo-eo1.pages.dev/2026/12/13/study/README/</id>
-        <title>其他</title>
-        <link rel="alternate" href="https://my-blog-hexo-eo1.pages.dev/2026/12/13/study/README/"/>
-        <content type="html">&lt;p&gt;&amp;lt;Catalog /&amp;gt;&lt;/p&gt;
-</content>
-        <updated>2026-12-13T10:34:34.737Z</updated>
-    </entry>
-    <entry>
-        <id>https://my-blog-hexo-eo1.pages.dev/2026/12/13/other/README/</id>
-        <title>其他</title>
-        <link rel="alternate" href="https://my-blog-hexo-eo1.pages.dev/2026/12/13/other/README/"/>
-        <content type="html">&lt;p&gt;&amp;lt;Catalog /&amp;gt;&lt;/p&gt;
-</content>
-        <updated>2026-12-13T10:34:34.728Z</updated>
-    </entry>
-    <entry>
-        <id>https://my-blog-hexo-eo1.pages.dev/2026/11/16/dev/20261116-1/</id>
+        <id>https://my-blog-hexo-eo1.pages.dev/2026/11/16/20261116-1/</id>
         <title>折腾archlinux的美化</title>
-        <link rel="alternate" href="https://my-blog-hexo-eo1.pages.dev/2026/11/16/dev/20261116-1/"/>
+        <link rel="alternate" href="https://my-blog-hexo-eo1.pages.dev/2026/11/16/20261116-1/"/>
         <content type="html">&lt;h1 id=&#34;折腾-arch-linux-的美化&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#折腾-arch-linux-的美化&#34;&gt;#&lt;/a&gt; 折腾 Arch Linux 的美化&lt;/h1&gt;
 &lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/covers/2026_11_16.png&#34; alt=&#34;桌面展示&#34; /&gt;&lt;/p&gt;
 &lt;h2 id=&#34;参考链接&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#参考链接&#34;&gt;#&lt;/a&gt; 参考链接&lt;/h2&gt;
@@ -74,9 +38,9 @@
         <updated>2026-11-15T16:00:00.000Z</updated>
     </entry>
     <entry>
-        <id>https://my-blog-hexo-eo1.pages.dev/2026/11/05/dev/20261105-1/</id>
+        <id>https://my-blog-hexo-eo1.pages.dev/2026/11/05/20261105-1/</id>
         <title>全组件测试页</title>
-        <link rel="alternate" href="https://my-blog-hexo-eo1.pages.dev/2026/11/05/dev/20261105-1/"/>
+        <link rel="alternate" href="https://my-blog-hexo-eo1.pages.dev/2026/11/05/20261105-1/"/>
         <content type="html">&lt;h1 id=&#34;markdown-latex-全组件测试&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#markdown-latex-全组件测试&#34;&gt;#&lt;/a&gt; Markdown &amp;amp; LaTeX 全组件测试&lt;/h1&gt;
 &lt;blockquote&gt;
 &lt;p&gt;用来一次性测试博客所有渲染组件&lt;/p&gt;

@@ -13,53 +13,17 @@
         <pubDate>Sun, 13 Dec 2026 19:34:34 +0900</pubDate>
         <lastBuildDate>Sun, 13 Dec 2026 19:34:34 +0900</lastBuildDate>
         <item>
-            <guid isPermalink="true">https://my-blog-hexo-eo1.pages.dev/2026/12/13/life/README/</guid>
-            <title>生活</title>
-            <link>https://my-blog-hexo-eo1.pages.dev/2026/12/13/life/README/</link>
-            <pubDate>Sun, 13 Dec 2026 19:34:34 +0900</pubDate>
-            <description><![CDATA[ &lt;p&gt;&amp;lt;Catalog /&amp;gt;&lt;/p&gt;
- ]]></description>
-        </item>
-        <item>
-            <guid isPermalink="true">https://my-blog-hexo-eo1.pages.dev/2026/12/13/dev/README/</guid>
-            <title>开发</title>
-            <link>https://my-blog-hexo-eo1.pages.dev/2026/12/13/dev/README/</link>
-            <pubDate>Sun, 13 Dec 2026 19:34:34 +0900</pubDate>
-            <description><![CDATA[ &lt;p&gt;&amp;lt;Catalog /&amp;gt;&lt;/p&gt;
- ]]></description>
-        </item>
-        <item>
             <guid isPermalink="true">https://my-blog-hexo-eo1.pages.dev/2026/12/13/README/</guid>
-            <title>笔记 notes</title>
+            <title>开发</title>
             <link>https://my-blog-hexo-eo1.pages.dev/2026/12/13/README/</link>
             <pubDate>Sun, 13 Dec 2026 19:34:34 +0900</pubDate>
-            <description><![CDATA[ &lt;h2 id=&#34;笔记&#34;&gt;&lt;a class=&#34;anchor&#34; href=&#34;#笔记&#34;&gt;#&lt;/a&gt; 笔记&lt;/h2&gt;
-&lt;p&gt;随笔, 感想, 生活中的一点..小事&lt;/p&gt;
-&lt;p&gt;开发, 学习, 生活, 一点胡思乱想, 分享一些自己的资源...&lt;/p&gt;
-&lt;p&gt;大概就是这些吧&lt;/p&gt;
-&lt;p&gt;&amp;lt;Catalog /&amp;gt;&lt;/p&gt;
- ]]></description>
-        </item>
-        <item>
-            <guid isPermalink="true">https://my-blog-hexo-eo1.pages.dev/2026/12/13/study/README/</guid>
-            <title>其他</title>
-            <link>https://my-blog-hexo-eo1.pages.dev/2026/12/13/study/README/</link>
-            <pubDate>Sun, 13 Dec 2026 19:34:34 +0900</pubDate>
             <description><![CDATA[ &lt;p&gt;&amp;lt;Catalog /&amp;gt;&lt;/p&gt;
  ]]></description>
         </item>
         <item>
-            <guid isPermalink="true">https://my-blog-hexo-eo1.pages.dev/2026/12/13/other/README/</guid>
-            <title>其他</title>
-            <link>https://my-blog-hexo-eo1.pages.dev/2026/12/13/other/README/</link>
-            <pubDate>Sun, 13 Dec 2026 19:34:34 +0900</pubDate>
-            <description><![CDATA[ &lt;p&gt;&amp;lt;Catalog /&amp;gt;&lt;/p&gt;
- ]]></description>
-        </item>
-        <item>
-            <guid isPermalink="true">https://my-blog-hexo-eo1.pages.dev/2026/11/16/dev/20261116-1/</guid>
+            <guid isPermalink="true">https://my-blog-hexo-eo1.pages.dev/2026/11/16/20261116-1/</guid>
             <title>折腾archlinux的美化</title>
-            <link>https://my-blog-hexo-eo1.pages.dev/2026/11/16/dev/20261116-1/</link>
+            <link>https://my-blog-hexo-eo1.pages.dev/2026/11/16/20261116-1/</link>
             <category term="archlinux" scheme="https://my-blog-hexo-eo1.pages.dev/tags/archlinux/" />
             <category term="hyprland" scheme="https://my-blog-hexo-eo1.pages.dev/tags/hyprland/" />
             <category term="system" scheme="https://my-blog-hexo-eo1.pages.dev/tags/system/" />
@@ -77,9 +41,9 @@
  ]]></description>
         </item>
         <item>
-            <guid isPermalink="true">https://my-blog-hexo-eo1.pages.dev/2026/11/05/dev/20261105-1/</guid>
+            <guid isPermalink="true">https://my-blog-hexo-eo1.pages.dev/2026/11/05/20261105-1/</guid>
             <title>全组件测试页</title>
-            <link>https://my-blog-hexo-eo1.pages.dev/2026/11/05/dev/20261105-1/</link>
+            <link>https://my-blog-hexo-eo1.pages.dev/2026/11/05/20261105-1/</link>
             <category term="测试" scheme="https://my-blog-hexo-eo1.pages.dev/tags/%E6%B5%8B%E8%AF%95/" />
             <category term="markdown" scheme="https://my-blog-hexo-eo1.pages.dev/tags/markdown/" />
             <category term="latex" scheme="https://my-blog-hexo-eo1.pages.dev/tags/latex/" />
